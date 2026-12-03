@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        .navbar {
+            background: #1e293b;
+            color: white;
+            padding: 20px 30px;
+        }
+
+        .navbar h2 {
+            font-size: 22px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: #64748b;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .card h3 {
+            font-size: 15px;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .card .number {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .total {
+            border-left: 5px solid #2563eb;
+        }
+
+        .active {
+            border-left: 5px solid #16a34a;
+        }
+
+        .graduated {
+            border-left: 5px solid #9333ea;
+        }
+
+        .leave {
+            border-left: 5px solid #ea580c;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 16px 20px;
+            }
+
+            .container {
+                margin-top: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Student Management System</h2>
+    </nav>
+
+    <main class="container">
+
+        <section class="header">
+            <h1>Dashboard</h1>
+            <p>Overview of student records and academic information.</p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card total">
+                <h3>Total Students</h3>
+                <div class="number">{{ total_students }}</div>
+            </div>
+
+            <div class="card active">
+                <h3>Active Students</h3>
+                <div class="number">{{ active_students }}</div>
+            </div>
+
+            <div class="card graduated">
+                <h3>Graduated Students</h3>
+                <div class="number">{{ graduated_students }}</div>
+            </div>
+
+            <div class="card leave">
+                <h3>Students on Leave</h3>
+                <div class="number">{{ on_leave_students }}</div>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
