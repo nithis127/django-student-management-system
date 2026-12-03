@@ -1,0 +1,501 @@
+student_id,first_name,last_name,email,date_of_birth,gender,phone,city,course,department,academic_year,admission_date,status
+STU0001,Karthik,Iyer,student001@example.edu,2002-09-30,Male,9890779946,Chennai,BCA,Computer Applications,3,2023-09-01,Graduated
+STU0002,Aditya,Joshi,student002@example.edu,2000-05-02,Male,9349817734,Mumbai,B.Com,Commerce,1,2022-12-09,Graduated
+STU0003,Aarav,Verma,student003@example.edu,2002-06-21,Other,9969119330,Bengaluru,MCA,Computer Applications,4,2024-12-06,Active
+STU0004,Akash,Mishra,student004@example.edu,2001-09-28,Other,9209747451,Chennai,B.Sc Computer Science,Computer Science,3,2023-08-15,On Leave
+STU0005,Ananya,Krishnan,student005@example.edu,2000-06-26,Female,9506448196,Chennai,B.Sc Computer Science,Computer Science,3,2024-12-27,Graduated
+STU0006,Meera,Raj,student006@example.edu,2007-11-25,Female,9810026086,Madurai,B.Sc Computer Science,Computer Science,2,2022-10-21,Active
+STU0007,Aditya,Menon,student007@example.edu,2003-02-12,Other,9274648506,Kochi,BCA,Computer Applications,4,2024-12-15,Active
+STU0008,Ishaan,Das,student008@example.edu,2006-10-31,Male,9673528321,Madurai,B.Tech,Engineering,1,2025-12-22,Active
+STU0009,Riya,Gupta,student009@example.edu,2007-09-05,Female,9345938494,Bengaluru,B.Sc Computer Science,Computer Science,2,2024-03-26,Active
+STU0010,Priya,Das,student010@example.edu,2006-05-12,Male,9803771909,Pune,BCA,Computer Applications,2,2024-03-06,On Leave
+STU0011,Gokul,Thomas,student011@example.edu,2001-07-25,Other,9902099969,Trivandrum,MCA,Computer Applications,3,2023-10-19,On Leave
+STU0012,Gokul,Joshi,student012@example.edu,2002-06-17,Prefer not to say,9197613238,Bengaluru,B.Com,Commerce,3,2023-03-11,Active
+STU0013,Arjun,Patel,student013@example.edu,2006-09-08,Prefer not to say,9509760584,Trivandrum,B.Tech,Engineering,4,2022-10-09,On Leave
+STU0014,Sneha,Das,student014@example.edu,2007-08-18,Other,9925276600,Kochi,BBA,Business Administration,1,2023-01-21,Active
+STU0015,Meera,Mishra,student015@example.edu,2000-01-14,Male,9645119047,Chennai,MCA,Computer Applications,4,2023-11-22,Active
+STU0016,Manoj,Shetty,student016@example.edu,2001-09-18,Male,9679153816,Mumbai,BBA,Business Administration,2,2024-07-05,Active
+STU0017,Divya,Pillai,student017@example.edu,2001-04-03,Other,9357109965,Bengaluru,B.Com,Commerce,1,2024-06-13,Active
+STU0018,Gokul,Joshi,student018@example.edu,2005-06-13,Male,9237859287,Pune,BCA,Computer Applications,1,2022-10-20,Graduated
+STU0019,Diya,Das,student019@example.edu,2002-05-17,Male,9865523129,Hyderabad,BBA,Business Administration,4,2025-06-09,On Leave
+STU0020,Harini,Krishnan,student020@example.edu,2001-05-10,Male,9168747287,Kochi,B.Com,Commerce,4,2023-10-21,Active
+STU0021,Vijay,Verma,student021@example.edu,2000-01-30,Female,9345824373,Chennai,MCA,Computer Applications,2,2022-10-24,Active
+STU0022,Keerthana,Pillai,student022@example.edu,2003-02-14,Prefer not to say,9330035022,Mumbai,BCA,Computer Applications,2,2026-03-02,Active
+STU0023,Pooja,Joshi,student023@example.edu,2002-09-22,Prefer not to say,9304451095,Chennai,BBA,Business Administration,4,2025-01-24,Active
+STU0024,Harini,Mishra,student024@example.edu,2004-08-10,Female,9823019672,Chennai,B.Sc Computer Science,Computer Science,4,2025-01-12,Active
+STU0025,Priya,Pillai,student025@example.edu,2002-02-23,Prefer not to say,9250519597,Mysuru,BCA,Computer Applications,2,2023-06-25,Active
+STU0026,Krishna,Thomas,student026@example.edu,2004-12-20,Female,9154318806,Mumbai,MCA,Computer Applications,1,2025-07-02,Active
+STU0027,Aditya,Menon,student027@example.edu,2005-06-12,Male,9530613729,Bengaluru,MCA,Computer Applications,4,2025-02-10,Active
+STU0028,Priya,Kumar,student028@example.edu,2005-02-06,Prefer not to say,9847959430,Mumbai,B.Com,Commerce,3,2024-01-06,On Leave
+STU0029,Arjun,Rao,student029@example.edu,2000-08-27,Female,9903132646,Kochi,B.Sc Computer Science,Computer Science,2,2025-08-30,Active
+STU0030,Aadhya,Joshi,student030@example.edu,2000-08-20,Female,9299528037,Chennai,B.Com,Commerce,2,2025-04-06,Graduated
+STU0031,Aditya,Menon,student031@example.edu,2006-05-22,Female,9765055833,Chennai,B.Com,Commerce,1,2023-10-18,On Leave
+STU0032,Harini,Joshi,student032@example.edu,2002-12-04,Other,9356287095,Hyderabad,BBA,Business Administration,3,2023-07-24,On Leave
+STU0033,Arjun,Singh,student033@example.edu,2000-10-24,Prefer not to say,9766964667,Trivandrum,B.Com,Commerce,3,2022-06-20,Active
+STU0034,Aditya,Verma,student034@example.edu,2001-06-26,Female,9362298393,Kochi,MCA,Computer Applications,3,2024-05-15,Active
+STU0035,Diya,Thomas,student035@example.edu,2006-11-10,Female,9817112652,Mumbai,BBA,Business Administration,3,2026-01-30,Active
+STU0036,Nandhini,Iyer,student036@example.edu,2001-04-17,Male,9392431670,Hyderabad,MCA,Computer Applications,3,2023-01-06,Graduated
+STU0037,Ishaan,Pillai,student037@example.edu,2005-09-01,Other,9154544899,Chennai,MCA,Computer Applications,3,2025-02-25,On Leave
+STU0038,Manoj,Das,student038@example.edu,2003-09-28,Other,9273497327,Pune,BCA,Computer Applications,1,2023-02-23,Graduated
+STU0039,Akash,Mishra,student039@example.edu,2001-04-03,Male,9685823118,Bengaluru,BBA,Business Administration,1,2022-11-02,Active
+STU0040,Vijay,Verma,student040@example.edu,2001-06-06,Other,9491541578,Bengaluru,MCA,Computer Applications,4,2022-08-25,Active
+STU0041,Ishaan,Menon,student041@example.edu,2003-12-19,Prefer not to say,9766430218,Coimbatore,B.Tech,Engineering,1,2025-07-21,Active
+STU0042,Keerthana,Patel,student042@example.edu,2000-04-11,Other,9940081098,Mysuru,MCA,Computer Applications,4,2023-06-03,Active
+STU0043,Krishna,Patel,student043@example.edu,2004-04-15,Prefer not to say,9338836384,Madurai,B.Tech,Engineering,1,2022-08-19,On Leave
+STU0044,Nikhil,Singh,student044@example.edu,2000-04-06,Male,9527849588,Kochi,MCA,Computer Applications,2,2026-02-11,Active
+STU0045,Keerthana,Reddy,student045@example.edu,2007-03-12,Prefer not to say,9829627019,Mumbai,B.Sc Computer Science,Computer Science,3,2025-04-09,Active
+STU0046,Aarav,Iyer,student046@example.edu,2006-07-06,Female,9216396351,Trivandrum,B.Sc Computer Science,Computer Science,2,2023-11-26,On Leave
+STU0047,Nikhil,Pillai,student047@example.edu,2004-04-26,Male,9373506211,Bengaluru,B.Com,Commerce,1,2025-08-24,On Leave
+STU0048,Aarav,Shetty,student048@example.edu,2004-01-31,Female,9813219781,Kochi,BBA,Business Administration,2,2024-10-31,Graduated
+STU0049,Neha,Iyer,student049@example.edu,2005-09-08,Prefer not to say,9450236225,Mysuru,B.Tech,Engineering,3,2024-02-24,Active
+STU0050,Varun,Nair,student050@example.edu,2007-06-16,Male,9760904107,Trivandrum,MCA,Computer Applications,4,2024-07-16,Active
+STU0051,Priya,Verma,student051@example.edu,2003-03-21,Prefer not to say,9943702118,Trivandrum,BCA,Computer Applications,3,2023-08-05,Graduated
+STU0052,Karthik,Pillai,student052@example.edu,2004-12-16,Male,9648868899,Pune,B.Com,Commerce,4,2026-03-15,Active
+STU0053,Harini,Reddy,student053@example.edu,2001-01-17,Other,9341206079,Madurai,B.Sc Computer Science,Computer Science,3,2023-09-25,Active
+STU0054,Aarav,Sharma,student054@example.edu,2006-11-08,Prefer not to say,9545002643,Trivandrum,MCA,Computer Applications,4,2022-10-28,Active
+STU0055,Akash,Gupta,student055@example.edu,2002-09-26,Female,9906341966,Chennai,B.Com,Commerce,4,2023-03-30,On Leave
+STU0056,Kavya,Patel,student056@example.edu,2000-07-24,Male,9230307805,Pune,B.Tech,Engineering,4,2025-07-16,Active
+STU0057,Sahana,Thomas,student057@example.edu,2004-12-17,Prefer not to say,9991816852,Mumbai,B.Tech,Engineering,3,2025-11-06,On Leave
+STU0058,Gokul,Patel,student058@example.edu,2005-01-17,Male,9784683755,Hyderabad,B.Tech,Engineering,4,2023-11-13,Graduated
+STU0059,Sanjay,Menon,student059@example.edu,2000-11-13,Male,9391751878,Kochi,B.Sc Computer Science,Computer Science,4,2024-01-07,Active
+STU0060,Gokul,Verma,student060@example.edu,2001-09-09,Prefer not to say,9845122940,Coimbatore,BCA,Computer Applications,2,2023-09-17,Active
+STU0061,Aditya,Mishra,student061@example.edu,2006-01-31,Prefer not to say,9166857303,Madurai,B.Com,Commerce,3,2025-01-10,On Leave
+STU0062,Priya,Joshi,student062@example.edu,2006-06-16,Prefer not to say,9106330865,Kochi,B.Tech,Engineering,1,2024-07-19,Active
+STU0063,Rohan,Gupta,student063@example.edu,2005-06-22,Other,9567975319,Pune,B.Com,Commerce,2,2023-08-24,Active
+STU0064,Priya,Pillai,student064@example.edu,2001-11-07,Male,9768143326,Mumbai,B.Tech,Engineering,4,2025-01-13,Active
+STU0065,Nandhini,Gupta,student065@example.edu,2000-12-09,Prefer not to say,9245706210,Pune,BBA,Business Administration,1,2026-01-07,Active
+STU0066,Aadhya,Das,student066@example.edu,2002-05-16,Other,9462388455,Mysuru,B.Com,Commerce,3,2024-12-18,Active
+STU0067,Rohan,Mishra,student067@example.edu,2005-04-10,Female,9475767056,Madurai,B.Sc Computer Science,Computer Science,1,2022-07-10,Active
+STU0068,Rohan,Sharma,student068@example.edu,2002-03-27,Male,9356135680,Coimbatore,BCA,Computer Applications,2,2022-07-12,On Leave
+STU0069,Harini,Iyer,student069@example.edu,2005-03-19,Other,9923450567,Kochi,BBA,Business Administration,2,2026-05-03,Active
+STU0070,Divya,Raj,student070@example.edu,2001-11-01,Female,9721358005,Bengaluru,B.Tech,Engineering,1,2024-02-28,Active
+STU0071,Vijay,Gupta,student071@example.edu,2000-11-07,Male,9209415691,Hyderabad,B.Com,Commerce,2,2025-09-25,Graduated
+STU0072,Sahana,Iyer,student072@example.edu,2003-11-23,Prefer not to say,9810303128,Kochi,BBA,Business Administration,1,2025-05-27,Active
+STU0073,Sneha,Pillai,student073@example.edu,2005-06-30,Prefer not to say,9488896443,Pune,BCA,Computer Applications,4,2023-01-03,Active
+STU0074,Rahul,Patel,student074@example.edu,2006-11-27,Prefer not to say,9599154414,Mysuru,B.Tech,Engineering,3,2025-06-07,Graduated
+STU0075,Krishna,Pillai,student075@example.edu,2003-02-16,Male,9905817775,Pune,MCA,Computer Applications,1,2024-12-10,Graduated
+STU0076,Divya,Gupta,student076@example.edu,2005-07-17,Male,9623502759,Madurai,B.Sc Computer Science,Computer Science,1,2024-03-27,Active
+STU0077,Sahana,Das,student077@example.edu,2006-09-07,Other,9696776072,Bengaluru,B.Sc Computer Science,Computer Science,3,2026-05-07,Graduated
+STU0078,Ishaan,Reddy,student078@example.edu,2005-06-24,Male,9841536135,Pune,MCA,Computer Applications,4,2025-07-12,On Leave
+STU0079,Riya,Kumar,student079@example.edu,2002-06-26,Male,9428786222,Trivandrum,BCA,Computer Applications,3,2024-09-06,Active
+STU0080,Sanjay,Verma,student080@example.edu,2004-10-08,Other,9477753674,Pune,BBA,Business Administration,3,2025-07-02,Active
+STU0081,Meera,Das,student081@example.edu,2002-02-27,Female,9897662466,Mumbai,MCA,Computer Applications,1,2024-03-08,Active
+STU0082,Ishaan,Rao,student082@example.edu,2003-02-06,Other,9207939087,Madurai,B.Tech,Engineering,4,2025-09-20,Active
+STU0083,Kavya,Krishnan,student083@example.edu,2000-02-27,Male,9394539550,Bengaluru,MCA,Computer Applications,3,2026-05-21,Active
+STU0084,Varun,Singh,student084@example.edu,2007-02-25,Female,9113169872,Trivandrum,B.Tech,Engineering,2,2025-03-02,Active
+STU0085,Sanjay,Bose,student085@example.edu,2002-01-25,Other,9612957813,Chennai,B.Com,Commerce,3,2022-09-14,Active
+STU0086,Priya,Bose,student086@example.edu,2001-09-13,Other,9191462297,Madurai,BCA,Computer Applications,1,2023-04-02,Active
+STU0087,Varun,Mishra,student087@example.edu,2005-11-10,Prefer not to say,9575368059,Hyderabad,BBA,Business Administration,2,2024-07-19,Graduated
+STU0088,Rahul,Singh,student088@example.edu,2006-11-02,Male,9771641650,Madurai,BBA,Business Administration,1,2022-12-21,Active
+STU0089,Harini,Reddy,student089@example.edu,2001-12-12,Female,9268075622,Bengaluru,MCA,Computer Applications,2,2025-07-05,On Leave
+STU0090,Riya,Raj,student090@example.edu,2000-05-13,Other,9859088046,Hyderabad,B.Com,Commerce,3,2023-09-18,On Leave
+STU0091,Aditya,Menon,student091@example.edu,2004-10-07,Male,9795392488,Coimbatore,B.Sc Computer Science,Computer Science,2,2023-01-22,Active
+STU0092,Manoj,Nair,student092@example.edu,2001-11-10,Other,9571537429,Chennai,BCA,Computer Applications,1,2024-02-20,On Leave
+STU0093,Akash,Singh,student093@example.edu,2003-01-20,Prefer not to say,9570040006,Chennai,B.Tech,Engineering,4,2025-03-21,Graduated
+STU0094,Aadhya,Mishra,student094@example.edu,2006-10-08,Female,9198061499,Madurai,B.Tech,Engineering,3,2023-10-26,Graduated
+STU0095,Vijay,Kumar,student095@example.edu,2006-06-18,Male,9605196410,Mumbai,B.Tech,Engineering,3,2022-08-22,On Leave
+STU0096,Nandhini,Das,student096@example.edu,2007-02-13,Female,9604669821,Kochi,MCA,Computer Applications,4,2025-03-04,On Leave
+STU0097,Neha,Pillai,student097@example.edu,2001-10-20,Prefer not to say,9844826434,Pune,B.Tech,Engineering,1,2024-04-06,Active
+STU0098,Harini,Gupta,student098@example.edu,2005-02-05,Other,9371011200,Kochi,BBA,Business Administration,1,2022-11-28,Active
+STU0099,Rohan,Gupta,student099@example.edu,2007-05-17,Prefer not to say,9543721204,Bengaluru,BBA,Business Administration,1,2025-06-16,Active
+STU0100,Sneha,Krishnan,student100@example.edu,2007-01-05,Female,9318568997,Hyderabad,BBA,Business Administration,4,2024-11-22,Graduated
+STU0101,Arjun,Singh,student101@example.edu,2001-05-12,Male,9862123506,Coimbatore,B.Com,Commerce,4,2022-07-30,Active
+STU0102,Varun,Kumar,student102@example.edu,2001-01-16,Female,9595475899,Chennai,BBA,Business Administration,4,2023-09-04,Active
+STU0103,Sanjay,Singh,student103@example.edu,2004-08-28,Prefer not to say,9361704064,Pune,BBA,Business Administration,3,2025-02-13,Graduated
+STU0104,Arjun,Gupta,student104@example.edu,2000-10-12,Prefer not to say,9464938258,Mumbai,MCA,Computer Applications,2,2023-12-18,Active
+STU0105,Manoj,Kumar,student105@example.edu,2006-08-01,Prefer not to say,9259553112,Pune,B.Sc Computer Science,Computer Science,3,2025-08-31,Graduated
+STU0106,Sanjay,Krishnan,student106@example.edu,2005-02-08,Male,9848933239,Madurai,B.Sc Computer Science,Computer Science,4,2024-03-21,Graduated
+STU0107,Priya,Menon,student107@example.edu,2003-07-27,Prefer not to say,9514548900,Coimbatore,B.Com,Commerce,1,2025-01-24,On Leave
+STU0108,Aadhya,Nair,student108@example.edu,2001-02-15,Female,9664735673,Pune,BBA,Business Administration,3,2024-11-18,Active
+STU0109,Pooja,Nair,student109@example.edu,2000-11-02,Other,9463527356,Trivandrum,B.Com,Commerce,2,2025-01-17,On Leave
+STU0110,Karthik,Reddy,student110@example.edu,2003-07-21,Prefer not to say,9680911523,Bengaluru,B.Sc Computer Science,Computer Science,4,2025-12-05,Graduated
+STU0111,Aditya,Menon,student111@example.edu,2002-07-20,Prefer not to say,9205702499,Chennai,B.Tech,Engineering,3,2022-12-03,On Leave
+STU0112,Diya,Singh,student112@example.edu,2003-08-21,Other,9484897084,Kochi,BCA,Computer Applications,1,2022-09-23,On Leave
+STU0113,Arjun,Menon,student113@example.edu,2006-05-07,Male,9282518553,Coimbatore,BBA,Business Administration,4,2026-03-28,Active
+STU0114,Divya,Gupta,student114@example.edu,2005-07-31,Male,9349310440,Pune,BBA,Business Administration,2,2025-09-07,Active
+STU0115,Riya,Das,student115@example.edu,2005-03-20,Male,9179308612,Pune,B.Tech,Engineering,1,2024-01-11,Active
+STU0116,Vijay,Singh,student116@example.edu,2007-09-28,Prefer not to say,9424400672,Madurai,B.Tech,Engineering,4,2023-10-26,On Leave
+STU0117,Keerthana,Bose,student117@example.edu,2004-04-11,Other,9717199615,Hyderabad,BCA,Computer Applications,2,2025-08-15,Active
+STU0118,Aarav,Gupta,student118@example.edu,2006-05-07,Female,9751124015,Pune,B.Sc Computer Science,Computer Science,1,2026-04-05,Active
+STU0119,Rohan,Menon,student119@example.edu,2002-06-16,Male,9766676815,Hyderabad,BBA,Business Administration,3,2025-12-25,Active
+STU0120,Karthik,Iyer,student120@example.edu,2003-06-19,Female,9722312633,Kochi,B.Tech,Engineering,1,2024-11-19,Active
+STU0121,Aditya,Singh,student121@example.edu,2001-12-20,Male,9944511703,Mumbai,B.Sc Computer Science,Computer Science,4,2023-07-17,Active
+STU0122,Sneha,Shetty,student122@example.edu,2002-11-18,Other,9901611993,Kochi,B.Sc Computer Science,Computer Science,2,2025-02-11,Active
+STU0123,Riya,Reddy,student123@example.edu,2007-08-02,Prefer not to say,9963919401,Mumbai,MCA,Computer Applications,2,2026-03-13,Active
+STU0124,Aditya,Gupta,student124@example.edu,2006-01-06,Prefer not to say,9495765839,Hyderabad,BCA,Computer Applications,3,2023-02-09,Graduated
+STU0125,Priya,Krishnan,student125@example.edu,2005-04-15,Other,9755070775,Madurai,BCA,Computer Applications,2,2022-07-22,Active
+STU0126,Karthik,Thomas,student126@example.edu,2007-04-13,Female,9250084428,Bengaluru,B.Tech,Engineering,3,2024-09-14,Active
+STU0127,Meera,Bose,student127@example.edu,2002-08-19,Male,9517305280,Pune,BCA,Computer Applications,1,2025-06-05,Active
+STU0128,Harini,Verma,student128@example.edu,2004-08-26,Female,9995171130,Pune,B.Com,Commerce,2,2026-02-01,Graduated
+STU0129,Rahul,Das,student129@example.edu,2002-06-08,Prefer not to say,9353524015,Kochi,BCA,Computer Applications,3,2024-11-25,Active
+STU0130,Harini,Krishnan,student130@example.edu,2000-09-05,Other,9303805386,Chennai,BBA,Business Administration,3,2024-08-24,On Leave
+STU0131,Aditya,Rao,student131@example.edu,2000-07-26,Male,9235209737,Trivandrum,B.Tech,Engineering,1,2024-04-14,Active
+STU0132,Aditya,Verma,student132@example.edu,2002-08-12,Male,9946799779,Trivandrum,MCA,Computer Applications,2,2024-04-03,Active
+STU0133,Krishna,Nair,student133@example.edu,2001-12-15,Female,9241522640,Bengaluru,MCA,Computer Applications,3,2023-01-12,Active
+STU0134,Sahana,Menon,student134@example.edu,2000-03-05,Other,9156263020,Coimbatore,BBA,Business Administration,3,2023-05-23,On Leave
+STU0135,Sneha,Iyer,student135@example.edu,2005-05-04,Other,9651085057,Trivandrum,B.Tech,Engineering,1,2024-12-05,Active
+STU0136,Riya,Shetty,student136@example.edu,2007-05-22,Other,9591819409,Bengaluru,MCA,Computer Applications,1,2025-05-03,Active
+STU0137,Sanjay,Gupta,student137@example.edu,2005-07-01,Prefer not to say,9178910051,Chennai,B.Com,Commerce,1,2026-05-29,Active
+STU0138,Divya,Nair,student138@example.edu,2003-01-31,Other,9508992977,Trivandrum,BCA,Computer Applications,2,2025-11-30,Graduated
+STU0139,Meera,Thomas,student139@example.edu,2001-02-10,Female,9802992685,Mumbai,BBA,Business Administration,4,2026-05-08,Active
+STU0140,Rahul,Thomas,student140@example.edu,2003-10-20,Prefer not to say,9546665485,Chennai,MCA,Computer Applications,4,2024-12-15,Active
+STU0141,Rahul,Pillai,student141@example.edu,2004-03-13,Prefer not to say,9172083844,Chennai,B.Tech,Engineering,3,2023-04-09,Active
+STU0142,Aditya,Mishra,student142@example.edu,2001-06-16,Female,9729712082,Mumbai,BCA,Computer Applications,3,2025-07-14,Graduated
+STU0143,Neha,Iyer,student143@example.edu,2007-06-18,Female,9408839723,Trivandrum,B.Com,Commerce,3,2024-10-14,Active
+STU0144,Nikhil,Iyer,student144@example.edu,2001-09-25,Prefer not to say,9340781088,Chennai,BBA,Business Administration,2,2026-02-04,Active
+STU0145,Keerthana,Verma,student145@example.edu,2003-02-15,Male,9966747347,Mysuru,B.Sc Computer Science,Computer Science,1,2025-08-19,Graduated
+STU0146,Rohan,Raj,student146@example.edu,2006-10-30,Other,9131088245,Coimbatore,BBA,Business Administration,1,2026-02-07,Active
+STU0147,Akash,Singh,student147@example.edu,2000-01-26,Male,9708082645,Mysuru,B.Sc Computer Science,Computer Science,3,2023-06-07,Active
+STU0148,Arjun,Kumar,student148@example.edu,2004-03-20,Prefer not to say,9466034277,Coimbatore,BCA,Computer Applications,2,2024-10-07,Active
+STU0149,Meera,Pillai,student149@example.edu,2000-08-03,Male,9910069356,Trivandrum,BBA,Business Administration,1,2023-04-15,Active
+STU0150,Harini,Reddy,student150@example.edu,2007-06-04,Prefer not to say,9751842899,Pune,B.Sc Computer Science,Computer Science,4,2024-10-16,On Leave
+STU0151,Krishna,Rao,student151@example.edu,2003-11-14,Female,9404133583,Trivandrum,BBA,Business Administration,1,2024-10-28,On Leave
+STU0152,Sneha,Singh,student152@example.edu,2004-06-06,Female,9108253947,Madurai,BCA,Computer Applications,2,2025-10-10,Active
+STU0153,Ishaan,Nair,student153@example.edu,2003-09-05,Female,9634063428,Mysuru,B.Sc Computer Science,Computer Science,3,2023-02-01,Active
+STU0154,Arjun,Gupta,student154@example.edu,2005-08-11,Other,9177390472,Mysuru,BBA,Business Administration,2,2025-07-19,Active
+STU0155,Rahul,Kumar,student155@example.edu,2003-07-06,Prefer not to say,9715683222,Mysuru,B.Com,Commerce,1,2025-08-23,On Leave
+STU0156,Meera,Iyer,student156@example.edu,2003-08-23,Prefer not to say,9993381017,Kochi,B.Com,Commerce,1,2023-05-18,Active
+STU0157,Rahul,Iyer,student157@example.edu,2006-08-09,Female,9524951250,Hyderabad,MCA,Computer Applications,4,2024-08-29,Active
+STU0158,Kavya,Pillai,student158@example.edu,2005-09-21,Female,9669732591,Mumbai,MCA,Computer Applications,1,2025-12-18,Active
+STU0159,Gokul,Krishnan,student159@example.edu,2002-08-25,Male,9374843786,Madurai,B.Sc Computer Science,Computer Science,2,2022-12-28,Active
+STU0160,Divya,Nair,student160@example.edu,2001-12-26,Prefer not to say,9598165815,Trivandrum,B.Tech,Engineering,1,2025-12-08,Graduated
+STU0161,Riya,Joshi,student161@example.edu,2007-01-13,Male,9572191734,Chennai,B.Tech,Engineering,3,2024-03-09,On Leave
+STU0162,Riya,Singh,student162@example.edu,2003-12-12,Female,9433297890,Pune,B.Sc Computer Science,Computer Science,1,2025-04-05,On Leave
+STU0163,Aadhya,Sharma,student163@example.edu,2000-11-10,Female,9760360225,Trivandrum,B.Sc Computer Science,Computer Science,3,2026-01-11,Graduated
+STU0164,Priya,Thomas,student164@example.edu,2005-01-16,Male,9445236735,Trivandrum,BBA,Business Administration,1,2025-08-14,On Leave
+STU0165,Sneha,Nair,student165@example.edu,2001-02-27,Female,9641755366,Coimbatore,BCA,Computer Applications,4,2024-05-04,Active
+STU0166,Kavya,Thomas,student166@example.edu,2004-01-30,Other,9515985367,Mysuru,B.Com,Commerce,2,2024-07-03,Active
+STU0167,Harini,Raj,student167@example.edu,2000-09-26,Female,9699108439,Mysuru,BCA,Computer Applications,3,2024-04-06,Active
+STU0168,Krishna,Raj,student168@example.edu,2000-11-29,Male,9475617211,Hyderabad,MCA,Computer Applications,3,2025-09-06,On Leave
+STU0169,Arjun,Raj,student169@example.edu,2003-06-22,Prefer not to say,9790945624,Kochi,B.Tech,Engineering,1,2025-07-19,Active
+STU0170,Harini,Shetty,student170@example.edu,2005-09-13,Female,9489336282,Hyderabad,BCA,Computer Applications,4,2024-06-11,Active
+STU0171,Ishaan,Pillai,student171@example.edu,2002-07-16,Male,9182855381,Hyderabad,B.Com,Commerce,2,2023-03-09,Active
+STU0172,Sneha,Verma,student172@example.edu,2007-06-04,Male,9741288486,Mysuru,B.Tech,Engineering,1,2024-04-20,Active
+STU0173,Diya,Patel,student173@example.edu,2004-11-27,Prefer not to say,9491163514,Madurai,B.Tech,Engineering,2,2022-08-29,On Leave
+STU0174,Divya,Singh,student174@example.edu,2002-08-16,Male,9432288618,Pune,B.Tech,Engineering,4,2025-05-29,Active
+STU0175,Nikhil,Joshi,student175@example.edu,2003-02-28,Prefer not to say,9274008639,Madurai,B.Com,Commerce,4,2024-07-22,Graduated
+STU0176,Arjun,Das,student176@example.edu,2004-02-29,Female,9863860982,Mumbai,BCA,Computer Applications,4,2025-07-10,Active
+STU0177,Meera,Reddy,student177@example.edu,2005-01-14,Male,9992329618,Mysuru,MCA,Computer Applications,3,2025-04-17,Active
+STU0178,Nandhini,Menon,student178@example.edu,2000-04-19,Female,9525689202,Mumbai,B.Com,Commerce,3,2024-09-27,Active
+STU0179,Kavya,Gupta,student179@example.edu,2002-07-08,Other,9206389694,Kochi,BCA,Computer Applications,3,2022-07-28,Active
+STU0180,Arjun,Sharma,student180@example.edu,2007-10-22,Prefer not to say,9581682167,Trivandrum,B.Sc Computer Science,Computer Science,4,2023-03-12,Active
+STU0181,Gokul,Reddy,student181@example.edu,2002-06-02,Prefer not to say,9219385981,Hyderabad,BCA,Computer Applications,3,2023-04-03,Active
+STU0182,Meera,Iyer,student182@example.edu,2004-09-15,Prefer not to say,9167438668,Chennai,BCA,Computer Applications,2,2025-12-30,On Leave
+STU0183,Divya,Verma,student183@example.edu,2001-08-11,Prefer not to say,9101679695,Trivandrum,BCA,Computer Applications,2,2024-01-18,Active
+STU0184,Kavya,Joshi,student184@example.edu,2007-06-14,Female,9662087258,Kochi,B.Com,Commerce,2,2026-02-28,Active
+STU0185,Sneha,Verma,student185@example.edu,2004-05-18,Female,9782546314,Mysuru,BBA,Business Administration,1,2025-01-18,Active
+STU0186,Krishna,Kumar,student186@example.edu,2003-11-13,Female,9928393291,Trivandrum,B.Sc Computer Science,Computer Science,1,2023-10-07,Active
+STU0187,Arjun,Sharma,student187@example.edu,2007-03-17,Prefer not to say,9846668526,Pune,B.Sc Computer Science,Computer Science,3,2023-05-25,Active
+STU0188,Sahana,Nair,student188@example.edu,2000-05-31,Male,9147036629,Madurai,BCA,Computer Applications,4,2024-01-22,Active
+STU0189,Neha,Singh,student189@example.edu,2006-02-02,Other,9139321248,Madurai,BBA,Business Administration,4,2025-01-25,Active
+STU0190,Nikhil,Sharma,student190@example.edu,2003-01-24,Other,9569172971,Mysuru,B.Tech,Engineering,3,2023-02-10,On Leave
+STU0191,Gokul,Gupta,student191@example.edu,2005-07-25,Prefer not to say,9494435754,Mumbai,B.Sc Computer Science,Computer Science,2,2026-04-18,Active
+STU0192,Sahana,Reddy,student192@example.edu,2000-11-19,Male,9685698675,Hyderabad,B.Tech,Engineering,4,2024-10-29,Active
+STU0193,Ananya,Reddy,student193@example.edu,2003-06-09,Prefer not to say,9278933456,Pune,B.Sc Computer Science,Computer Science,3,2024-11-30,Active
+STU0194,Riya,Sharma,student194@example.edu,2006-11-23,Other,9786624943,Bengaluru,B.Tech,Engineering,3,2024-11-07,Active
+STU0195,Harini,Gupta,student195@example.edu,2000-05-07,Prefer not to say,9137365109,Coimbatore,B.Sc Computer Science,Computer Science,2,2023-03-20,Active
+STU0196,Kavya,Krishnan,student196@example.edu,2006-05-12,Male,9829137330,Pune,B.Sc Computer Science,Computer Science,4,2022-08-06,Active
+STU0197,Nikhil,Thomas,student197@example.edu,2005-12-08,Prefer not to say,9437568796,Hyderabad,BCA,Computer Applications,2,2024-06-21,Active
+STU0198,Ananya,Kumar,student198@example.edu,2005-08-06,Prefer not to say,9703091482,Chennai,B.Tech,Engineering,2,2025-04-26,Active
+STU0199,Rohan,Das,student199@example.edu,2002-05-28,Other,9845156039,Pune,B.Tech,Engineering,4,2025-11-05,Active
+STU0200,Ananya,Nair,student200@example.edu,2001-12-08,Prefer not to say,9194264587,Kochi,BCA,Computer Applications,4,2026-05-31,Active
+STU0201,Akash,Reddy,student201@example.edu,2003-05-13,Male,9952225000,Kochi,BBA,Business Administration,3,2023-04-19,Graduated
+STU0202,Kavya,Iyer,student202@example.edu,2002-08-27,Female,9487509692,Mumbai,MCA,Computer Applications,2,2025-03-08,Graduated
+STU0203,Nikhil,Thomas,student203@example.edu,2006-11-11,Female,9432098383,Mysuru,BBA,Business Administration,2,2022-11-24,On Leave
+STU0204,Sneha,Mishra,student204@example.edu,2001-05-28,Female,9583156434,Pune,B.Com,Commerce,1,2024-03-11,Graduated
+STU0205,Nikhil,Nair,student205@example.edu,2001-06-12,Female,9992699085,Chennai,BBA,Business Administration,2,2024-11-03,Graduated
+STU0206,Arjun,Singh,student206@example.edu,2003-08-14,Male,9471539452,Mumbai,MCA,Computer Applications,2,2026-05-23,Active
+STU0207,Keerthana,Reddy,student207@example.edu,2007-02-14,Other,9234400576,Hyderabad,B.Sc Computer Science,Computer Science,2,2025-07-03,Graduated
+STU0208,Varun,Reddy,student208@example.edu,2006-08-21,Male,9283825267,Trivandrum,BBA,Business Administration,2,2025-09-02,Graduated
+STU0209,Neha,Joshi,student209@example.edu,2000-11-28,Other,9799145494,Madurai,BCA,Computer Applications,1,2022-09-02,Graduated
+STU0210,Rahul,Raj,student210@example.edu,2005-08-01,Other,9789242701,Hyderabad,B.Tech,Engineering,1,2025-12-06,On Leave
+STU0211,Kavya,Gupta,student211@example.edu,2000-10-25,Female,9269737590,Pune,B.Sc Computer Science,Computer Science,4,2026-04-11,On Leave
+STU0212,Sanjay,Thomas,student212@example.edu,2006-10-20,Other,9871336275,Kochi,MCA,Computer Applications,3,2023-03-22,Active
+STU0213,Priya,Nair,student213@example.edu,2003-07-31,Prefer not to say,9231556899,Hyderabad,B.Sc Computer Science,Computer Science,1,2023-10-09,On Leave
+STU0214,Kavya,Nair,student214@example.edu,2003-04-03,Prefer not to say,9366578178,Coimbatore,BCA,Computer Applications,1,2024-07-26,Active
+STU0215,Nandhini,Joshi,student215@example.edu,2002-02-16,Prefer not to say,9652681586,Pune,B.Tech,Engineering,3,2023-04-23,On Leave
+STU0216,Gokul,Singh,student216@example.edu,2001-01-03,Prefer not to say,9358480413,Madurai,B.Com,Commerce,1,2024-08-14,Graduated
+STU0217,Nikhil,Sharma,student217@example.edu,2005-07-20,Prefer not to say,9406819991,Mumbai,BCA,Computer Applications,3,2025-10-06,Active
+STU0218,Keerthana,Iyer,student218@example.edu,2002-12-19,Prefer not to say,9492922240,Bengaluru,B.Com,Commerce,2,2024-06-19,On Leave
+STU0219,Aadhya,Joshi,student219@example.edu,2004-01-24,Other,9178954113,Mysuru,BBA,Business Administration,2,2025-07-08,Graduated
+STU0220,Riya,Verma,student220@example.edu,2001-06-11,Prefer not to say,9500718660,Kochi,B.Sc Computer Science,Computer Science,1,2022-12-16,Graduated
+STU0221,Nikhil,Nair,student221@example.edu,2005-08-10,Female,9141783553,Coimbatore,MCA,Computer Applications,4,2022-08-22,Active
+STU0222,Sahana,Bose,student222@example.edu,2001-09-02,Male,9452150647,Trivandrum,BBA,Business Administration,4,2025-10-24,Active
+STU0223,Diya,Gupta,student223@example.edu,2006-08-28,Prefer not to say,9861003571,Trivandrum,BBA,Business Administration,3,2024-04-19,Active
+STU0224,Sanjay,Kumar,student224@example.edu,2007-07-22,Prefer not to say,9726745401,Hyderabad,B.Sc Computer Science,Computer Science,3,2023-01-11,Active
+STU0225,Divya,Bose,student225@example.edu,2000-07-29,Prefer not to say,9283085932,Mumbai,B.Sc Computer Science,Computer Science,2,2025-09-08,Graduated
+STU0226,Rohan,Gupta,student226@example.edu,2000-05-09,Female,9304853117,Bengaluru,MCA,Computer Applications,2,2025-08-16,On Leave
+STU0227,Neha,Mishra,student227@example.edu,2007-09-29,Prefer not to say,9638824588,Trivandrum,MCA,Computer Applications,4,2023-07-23,On Leave
+STU0228,Keerthana,Sharma,student228@example.edu,2005-10-25,Other,9811060614,Pune,B.Tech,Engineering,2,2023-07-30,Graduated
+STU0229,Priya,Pillai,student229@example.edu,2005-12-23,Other,9825708356,Hyderabad,MCA,Computer Applications,4,2024-05-02,Graduated
+STU0230,Sanjay,Rao,student230@example.edu,2006-04-04,Male,9419561201,Hyderabad,MCA,Computer Applications,3,2024-02-02,Active
+STU0231,Akash,Bose,student231@example.edu,2003-11-29,Other,9409011489,Chennai,B.Sc Computer Science,Computer Science,4,2025-07-22,Graduated
+STU0232,Harini,Verma,student232@example.edu,2003-11-14,Other,9145168545,Hyderabad,B.Com,Commerce,4,2023-03-27,Active
+STU0233,Nikhil,Thomas,student233@example.edu,2005-05-16,Male,9989006374,Mumbai,B.Tech,Engineering,3,2023-08-13,Active
+STU0234,Nandhini,Verma,student234@example.edu,2001-07-16,Male,9360337343,Bengaluru,B.Tech,Engineering,3,2023-01-10,Graduated
+STU0235,Kavya,Menon,student235@example.edu,2004-08-19,Prefer not to say,9207959268,Coimbatore,BCA,Computer Applications,1,2024-04-07,Active
+STU0236,Varun,Patel,student236@example.edu,2005-05-09,Male,9911653317,Hyderabad,B.Com,Commerce,4,2026-01-23,Active
+STU0237,Meera,Sharma,student237@example.edu,2005-12-31,Male,9548700579,Coimbatore,BCA,Computer Applications,2,2022-08-16,Active
+STU0238,Manoj,Gupta,student238@example.edu,2003-03-31,Female,9420396197,Trivandrum,B.Com,Commerce,2,2022-08-16,Graduated
+STU0239,Ananya,Pillai,student239@example.edu,2007-03-11,Prefer not to say,9244096091,Mumbai,B.Sc Computer Science,Computer Science,4,2025-06-17,On Leave
+STU0240,Krishna,Rao,student240@example.edu,2001-10-27,Other,9871588919,Coimbatore,BCA,Computer Applications,3,2024-12-26,Active
+STU0241,Pooja,Pillai,student241@example.edu,2001-12-19,Prefer not to say,9987973565,Mysuru,B.Sc Computer Science,Computer Science,2,2025-11-03,Graduated
+STU0242,Neha,Reddy,student242@example.edu,2002-01-26,Prefer not to say,9447464644,Madurai,B.Com,Commerce,1,2023-03-15,Active
+STU0243,Krishna,Gupta,student243@example.edu,2002-12-29,Other,9725412469,Trivandrum,MCA,Computer Applications,4,2024-04-06,Active
+STU0244,Krishna,Krishnan,student244@example.edu,2000-09-11,Female,9599714064,Hyderabad,B.Tech,Engineering,2,2026-02-27,Active
+STU0245,Priya,Shetty,student245@example.edu,2007-09-28,Other,9494647257,Trivandrum,B.Tech,Engineering,3,2023-01-27,Active
+STU0246,Kavya,Nair,student246@example.edu,2005-02-06,Other,9546510829,Mumbai,B.Com,Commerce,2,2025-10-23,On Leave
+STU0247,Rohan,Verma,student247@example.edu,2002-10-10,Female,9664258474,Pune,B.Tech,Engineering,2,2026-03-25,Graduated
+STU0248,Akash,Krishnan,student248@example.edu,2000-09-09,Male,9714933740,Mumbai,BCA,Computer Applications,1,2025-06-26,Active
+STU0249,Diya,Pillai,student249@example.edu,2001-04-21,Male,9869784803,Trivandrum,BBA,Business Administration,4,2026-03-25,On Leave
+STU0250,Aditya,Shetty,student250@example.edu,2005-01-31,Prefer not to say,9590483627,Trivandrum,B.Com,Commerce,1,2023-02-26,Active
+STU0251,Varun,Thomas,student251@example.edu,2000-03-30,Other,9976659977,Bengaluru,B.Tech,Engineering,3,2024-08-19,Active
+STU0252,Vijay,Reddy,student252@example.edu,2003-11-12,Female,9681069884,Bengaluru,BCA,Computer Applications,4,2026-05-05,Active
+STU0253,Nandhini,Bose,student253@example.edu,2004-08-01,Male,9922301213,Mysuru,BCA,Computer Applications,3,2023-06-04,Active
+STU0254,Gokul,Gupta,student254@example.edu,2004-03-18,Male,9801726890,Kochi,B.Com,Commerce,4,2022-11-12,Active
+STU0255,Diya,Verma,student255@example.edu,2002-07-01,Female,9420364823,Pune,B.Com,Commerce,2,2022-06-08,Graduated
+STU0256,Rahul,Verma,student256@example.edu,2002-10-10,Other,9266560311,Hyderabad,B.Com,Commerce,2,2024-12-30,Active
+STU0257,Nandhini,Iyer,student257@example.edu,2006-11-23,Male,9321278458,Chennai,BCA,Computer Applications,4,2022-07-03,Active
+STU0258,Divya,Sharma,student258@example.edu,2002-09-29,Prefer not to say,9571332733,Madurai,B.Com,Commerce,1,2022-08-30,Graduated
+STU0259,Ishaan,Sharma,student259@example.edu,2002-08-17,Other,9720058859,Trivandrum,MCA,Computer Applications,3,2025-08-23,Active
+STU0260,Kavya,Singh,student260@example.edu,2004-08-20,Other,9165452764,Mumbai,MCA,Computer Applications,2,2024-02-06,Graduated
+STU0261,Gokul,Patel,student261@example.edu,2006-03-26,Female,9469812603,Mysuru,B.Tech,Engineering,4,2025-03-12,Graduated
+STU0262,Neha,Mishra,student262@example.edu,2003-05-13,Male,9910048118,Mumbai,B.Com,Commerce,2,2024-07-10,On Leave
+STU0263,Kavya,Menon,student263@example.edu,2005-03-11,Prefer not to say,9547221915,Mumbai,B.Sc Computer Science,Computer Science,2,2022-09-27,Graduated
+STU0264,Arjun,Gupta,student264@example.edu,2002-04-12,Female,9582954920,Kochi,MCA,Computer Applications,3,2024-04-07,Active
+STU0265,Varun,Rao,student265@example.edu,2004-03-24,Female,9178151583,Madurai,BCA,Computer Applications,3,2026-03-11,Graduated
+STU0266,Pooja,Verma,student266@example.edu,2002-05-05,Other,9116464447,Madurai,MCA,Computer Applications,4,2024-04-12,Active
+STU0267,Pooja,Iyer,student267@example.edu,2002-09-20,Male,9525880424,Madurai,B.Tech,Engineering,4,2026-04-25,Graduated
+STU0268,Neha,Singh,student268@example.edu,2005-12-25,Other,9431165907,Hyderabad,B.Com,Commerce,4,2026-01-19,Active
+STU0269,Sneha,Bose,student269@example.edu,2005-04-07,Male,9498041381,Kochi,B.Com,Commerce,1,2024-03-17,On Leave
+STU0270,Aadhya,Joshi,student270@example.edu,2000-03-07,Prefer not to say,9416960306,Coimbatore,MCA,Computer Applications,2,2023-11-17,Active
+STU0271,Neha,Menon,student271@example.edu,2005-08-07,Other,9376302498,Pune,B.Com,Commerce,2,2025-07-02,On Leave
+STU0272,Riya,Patel,student272@example.edu,2001-11-24,Prefer not to say,9297619784,Mumbai,B.Tech,Engineering,3,2023-03-14,Active
+STU0273,Sneha,Sharma,student273@example.edu,2000-01-27,Male,9777210736,Madurai,BCA,Computer Applications,1,2024-09-22,Active
+STU0274,Akash,Nair,student274@example.edu,2005-09-02,Other,9164907817,Trivandrum,BCA,Computer Applications,2,2024-12-20,Graduated
+STU0275,Nandhini,Bose,student275@example.edu,2000-03-05,Prefer not to say,9112724887,Bengaluru,B.Tech,Engineering,4,2022-06-14,Graduated
+STU0276,Pooja,Das,student276@example.edu,2000-03-11,Prefer not to say,9965615974,Coimbatore,BBA,Business Administration,3,2025-03-25,Active
+STU0277,Nandhini,Iyer,student277@example.edu,2002-09-14,Other,9975329786,Kochi,BBA,Business Administration,2,2023-06-29,Active
+STU0278,Sahana,Gupta,student278@example.edu,2004-07-21,Male,9848651792,Madurai,BCA,Computer Applications,3,2024-12-27,Active
+STU0279,Harini,Reddy,student279@example.edu,2001-01-17,Prefer not to say,9504982743,Mumbai,B.Tech,Engineering,1,2024-09-08,On Leave
+STU0280,Aadhya,Kumar,student280@example.edu,2000-12-04,Prefer not to say,9792463878,Kochi,B.Tech,Engineering,2,2025-03-20,Graduated
+STU0281,Keerthana,Iyer,student281@example.edu,2002-07-30,Prefer not to say,9391086098,Bengaluru,BBA,Business Administration,1,2023-08-07,Active
+STU0282,Harini,Das,student282@example.edu,2002-01-04,Female,9322434334,Trivandrum,BBA,Business Administration,1,2024-03-06,Active
+STU0283,Rohan,Gupta,student283@example.edu,2001-10-27,Male,9708485104,Mysuru,BCA,Computer Applications,3,2025-07-29,Graduated
+STU0284,Neha,Gupta,student284@example.edu,2007-09-24,Other,9157656107,Chennai,B.Tech,Engineering,2,2022-11-08,On Leave
+STU0285,Kavya,Reddy,student285@example.edu,2003-08-29,Other,9941328406,Pune,B.Sc Computer Science,Computer Science,4,2022-07-31,On Leave
+STU0286,Kavya,Krishnan,student286@example.edu,2004-11-03,Prefer not to say,9192013357,Trivandrum,BBA,Business Administration,4,2023-06-16,Active
+STU0287,Sahana,Menon,student287@example.edu,2000-12-02,Male,9508021882,Coimbatore,B.Tech,Engineering,1,2023-12-01,On Leave
+STU0288,Neha,Krishnan,student288@example.edu,2000-01-22,Prefer not to say,9486458467,Hyderabad,BCA,Computer Applications,1,2024-02-22,Active
+STU0289,Arjun,Reddy,student289@example.edu,2005-01-12,Prefer not to say,9210909937,Bengaluru,MCA,Computer Applications,4,2025-07-15,Active
+STU0290,Nikhil,Verma,student290@example.edu,2004-04-26,Other,9544325176,Mysuru,BCA,Computer Applications,3,2022-06-26,Active
+STU0291,Pooja,Verma,student291@example.edu,2007-09-08,Male,9249078381,Hyderabad,MCA,Computer Applications,2,2024-07-19,Active
+STU0292,Krishna,Bose,student292@example.edu,2001-11-15,Other,9552155193,Hyderabad,MCA,Computer Applications,1,2024-11-07,On Leave
+STU0293,Sahana,Reddy,student293@example.edu,2002-10-07,Prefer not to say,9737594763,Trivandrum,B.Sc Computer Science,Computer Science,3,2025-12-02,Active
+STU0294,Riya,Iyer,student294@example.edu,2000-01-28,Other,9765926290,Mysuru,MCA,Computer Applications,3,2024-08-19,Active
+STU0295,Riya,Pillai,student295@example.edu,2003-05-15,Male,9614332794,Kochi,B.Com,Commerce,2,2024-03-18,Active
+STU0296,Priya,Pillai,student296@example.edu,2006-06-16,Other,9503786306,Hyderabad,B.Sc Computer Science,Computer Science,4,2023-10-10,On Leave
+STU0297,Nikhil,Iyer,student297@example.edu,2006-08-22,Male,9831983367,Mumbai,BBA,Business Administration,2,2025-06-22,Active
+STU0298,Pooja,Thomas,student298@example.edu,2004-11-30,Female,9979357576,Mysuru,B.Tech,Engineering,2,2024-01-18,On Leave
+STU0299,Arjun,Singh,student299@example.edu,2007-05-21,Prefer not to say,9947264726,Mysuru,MCA,Computer Applications,3,2023-04-12,Active
+STU0300,Riya,Raj,student300@example.edu,2005-12-28,Prefer not to say,9683734594,Bengaluru,B.Com,Commerce,4,2025-04-03,Active
+STU0301,Akash,Verma,student301@example.edu,2001-03-23,Other,9278604592,Trivandrum,BBA,Business Administration,1,2023-10-22,Active
+STU0302,Vijay,Gupta,student302@example.edu,2001-03-09,Female,9377818215,Madurai,B.Sc Computer Science,Computer Science,4,2022-06-22,Graduated
+STU0303,Pooja,Shetty,student303@example.edu,2004-12-30,Prefer not to say,9597210335,Trivandrum,BBA,Business Administration,2,2024-07-06,Graduated
+STU0304,Arjun,Krishnan,student304@example.edu,2001-03-04,Prefer not to say,9192185888,Chennai,BCA,Computer Applications,4,2024-01-27,Active
+STU0305,Nikhil,Singh,student305@example.edu,2002-04-27,Prefer not to say,9473984594,Pune,B.Sc Computer Science,Computer Science,4,2025-05-03,Active
+STU0306,Riya,Thomas,student306@example.edu,2003-05-14,Female,9124250578,Kochi,B.Sc Computer Science,Computer Science,1,2022-08-31,Active
+STU0307,Harini,Patel,student307@example.edu,2005-10-14,Male,9455397438,Mumbai,B.Tech,Engineering,2,2023-05-24,On Leave
+STU0308,Riya,Menon,student308@example.edu,2002-02-02,Prefer not to say,9524753348,Bengaluru,B.Com,Commerce,2,2026-01-02,Graduated
+STU0309,Gokul,Rao,student309@example.edu,2004-05-11,Male,9320959407,Hyderabad,B.Com,Commerce,4,2022-06-10,Active
+STU0310,Vijay,Iyer,student310@example.edu,2004-02-07,Male,9591291025,Chennai,BBA,Business Administration,2,2024-03-29,Active
+STU0311,Harini,Bose,student311@example.edu,2006-09-11,Prefer not to say,9730291513,Chennai,BBA,Business Administration,3,2024-08-04,Active
+STU0312,Nikhil,Thomas,student312@example.edu,2007-07-22,Other,9759797724,Trivandrum,BBA,Business Administration,2,2026-05-16,Active
+STU0313,Harini,Nair,student313@example.edu,2002-09-04,Female,9296542559,Kochi,B.Sc Computer Science,Computer Science,1,2024-02-16,Active
+STU0314,Sneha,Gupta,student314@example.edu,2006-06-12,Prefer not to say,9299451515,Pune,B.Com,Commerce,2,2024-07-25,Graduated
+STU0315,Akash,Patel,student315@example.edu,2005-06-28,Male,9300895568,Kochi,BBA,Business Administration,2,2024-01-13,On Leave
+STU0316,Divya,Sharma,student316@example.edu,2005-06-07,Male,9975331448,Mysuru,B.Sc Computer Science,Computer Science,1,2023-03-07,Graduated
+STU0317,Sneha,Bose,student317@example.edu,2004-08-29,Prefer not to say,9624737111,Coimbatore,B.Com,Commerce,4,2026-05-25,Active
+STU0318,Vijay,Kumar,student318@example.edu,2000-05-13,Male,9677252858,Hyderabad,MCA,Computer Applications,3,2023-12-15,Active
+STU0319,Rohan,Thomas,student319@example.edu,2006-03-01,Female,9714947037,Chennai,BBA,Business Administration,4,2025-04-12,Active
+STU0320,Rohan,Verma,student320@example.edu,2004-12-12,Male,9556506372,Chennai,B.Sc Computer Science,Computer Science,1,2025-06-23,Active
+STU0321,Meera,Sharma,student321@example.edu,2003-11-28,Prefer not to say,9226042285,Madurai,B.Com,Commerce,3,2022-11-26,Active
+STU0322,Sahana,Joshi,student322@example.edu,2007-12-21,Prefer not to say,9278221407,Trivandrum,B.Tech,Engineering,3,2025-11-01,Active
+STU0323,Sahana,Rao,student323@example.edu,2006-05-24,Other,9740871060,Mumbai,MCA,Computer Applications,1,2024-05-19,Active
+STU0324,Neha,Singh,student324@example.edu,2005-10-08,Female,9245587477,Mysuru,B.Sc Computer Science,Computer Science,3,2026-03-23,Active
+STU0325,Krishna,Nair,student325@example.edu,2002-10-19,Other,9989575564,Madurai,B.Tech,Engineering,2,2023-03-27,On Leave
+STU0326,Sanjay,Nair,student326@example.edu,2007-01-15,Prefer not to say,9585322421,Chennai,BBA,Business Administration,3,2024-09-26,Active
+STU0327,Priya,Shetty,student327@example.edu,2007-10-16,Prefer not to say,9624033772,Kochi,B.Tech,Engineering,3,2024-06-25,Graduated
+STU0328,Aarav,Reddy,student328@example.edu,2007-02-13,Other,9168000803,Mumbai,B.Tech,Engineering,4,2026-02-20,On Leave
+STU0329,Ishaan,Mishra,student329@example.edu,2003-01-04,Other,9462661837,Mumbai,MCA,Computer Applications,4,2024-03-23,Graduated
+STU0330,Arjun,Joshi,student330@example.edu,2007-08-27,Female,9206917560,Pune,B.Com,Commerce,3,2022-09-08,Active
+STU0331,Ananya,Patel,student331@example.edu,2000-01-03,Male,9839369897,Coimbatore,B.Com,Commerce,4,2024-10-24,Active
+STU0332,Diya,Das,student332@example.edu,2002-10-22,Other,9813510897,Coimbatore,BCA,Computer Applications,3,2022-11-16,Active
+STU0333,Priya,Singh,student333@example.edu,2004-10-24,Female,9855590022,Chennai,B.Tech,Engineering,2,2026-02-02,Active
+STU0334,Ishaan,Bose,student334@example.edu,2006-08-28,Prefer not to say,9109971784,Bengaluru,BCA,Computer Applications,2,2023-09-07,Active
+STU0335,Manoj,Iyer,student335@example.edu,2005-05-10,Male,9511318205,Chennai,B.Com,Commerce,2,2022-10-24,Active
+STU0336,Ananya,Pillai,student336@example.edu,2001-07-15,Male,9788887139,Coimbatore,B.Sc Computer Science,Computer Science,3,2024-07-23,Active
+STU0337,Sneha,Joshi,student337@example.edu,2004-12-07,Male,9774395804,Coimbatore,BCA,Computer Applications,2,2024-05-20,On Leave
+STU0338,Divya,Thomas,student338@example.edu,2001-02-15,Female,9733050169,Mysuru,MCA,Computer Applications,1,2023-03-14,Active
+STU0339,Rahul,Pillai,student339@example.edu,2003-02-08,Female,9366467312,Mumbai,MCA,Computer Applications,2,2026-01-11,Graduated
+STU0340,Divya,Raj,student340@example.edu,2007-05-20,Male,9655928892,Trivandrum,B.Sc Computer Science,Computer Science,1,2024-02-08,Graduated
+STU0341,Ishaan,Gupta,student341@example.edu,2002-09-07,Prefer not to say,9221057584,Madurai,B.Sc Computer Science,Computer Science,1,2025-03-10,On Leave
+STU0342,Karthik,Raj,student342@example.edu,2004-01-19,Male,9515364404,Trivandrum,BCA,Computer Applications,1,2024-03-10,On Leave
+STU0343,Nikhil,Verma,student343@example.edu,2005-04-13,Female,9730676755,Chennai,B.Tech,Engineering,2,2022-10-28,Active
+STU0344,Krishna,Rao,student344@example.edu,2004-06-18,Other,9774922644,Mumbai,BCA,Computer Applications,1,2025-04-03,On Leave
+STU0345,Rahul,Gupta,student345@example.edu,2003-02-10,Other,9184848753,Mumbai,BCA,Computer Applications,2,2022-11-19,Active
+STU0346,Sahana,Nair,student346@example.edu,2004-05-19,Female,9433041955,Mysuru,BBA,Business Administration,3,2025-09-14,Active
+STU0347,Aadhya,Menon,student347@example.edu,2001-04-20,Female,9432097676,Coimbatore,BCA,Computer Applications,4,2024-12-15,Active
+STU0348,Aarav,Nair,student348@example.edu,2001-11-02,Other,9661572729,Mumbai,B.Tech,Engineering,1,2025-03-13,Active
+STU0349,Diya,Krishnan,student349@example.edu,2001-04-28,Other,9966625455,Mysuru,MCA,Computer Applications,3,2022-07-31,Active
+STU0350,Sneha,Reddy,student350@example.edu,2005-07-25,Other,9159527291,Pune,B.Sc Computer Science,Computer Science,1,2024-12-19,Graduated
+STU0351,Diya,Krishnan,student351@example.edu,2001-02-25,Female,9345247378,Mumbai,MCA,Computer Applications,3,2025-08-19,Active
+STU0352,Aadhya,Kumar,student352@example.edu,2005-04-16,Prefer not to say,9261152186,Coimbatore,MCA,Computer Applications,1,2024-06-15,Active
+STU0353,Varun,Mishra,student353@example.edu,2002-10-13,Other,9391261014,Chennai,MCA,Computer Applications,3,2024-09-30,Graduated
+STU0354,Nikhil,Iyer,student354@example.edu,2002-01-04,Female,9530489781,Chennai,BBA,Business Administration,1,2023-09-01,On Leave
+STU0355,Keerthana,Singh,student355@example.edu,2000-12-19,Prefer not to say,9108556837,Kochi,B.Sc Computer Science,Computer Science,3,2025-07-07,Active
+STU0356,Meera,Joshi,student356@example.edu,2005-03-15,Prefer not to say,9929587172,Madurai,B.Sc Computer Science,Computer Science,2,2024-06-24,Graduated
+STU0357,Rohan,Menon,student357@example.edu,2004-08-06,Male,9681479730,Kochi,MCA,Computer Applications,1,2022-07-19,Active
+STU0358,Neha,Kumar,student358@example.edu,2003-06-13,Male,9668883968,Madurai,B.Tech,Engineering,4,2022-12-30,On Leave
+STU0359,Sanjay,Sharma,student359@example.edu,2001-01-16,Male,9658087211,Mysuru,MCA,Computer Applications,3,2022-08-29,Active
+STU0360,Riya,Reddy,student360@example.edu,2005-09-01,Prefer not to say,9180348617,Trivandrum,BBA,Business Administration,1,2023-03-01,Graduated
+STU0361,Aadhya,Mishra,student361@example.edu,2002-08-27,Other,9438238241,Mysuru,B.Tech,Engineering,2,2024-01-19,Active
+STU0362,Neha,Thomas,student362@example.edu,2000-11-01,Male,9937450959,Trivandrum,B.Sc Computer Science,Computer Science,2,2023-07-21,Active
+STU0363,Arjun,Iyer,student363@example.edu,2005-03-23,Prefer not to say,9229640083,Mumbai,MCA,Computer Applications,4,2024-03-05,Active
+STU0364,Rohan,Rao,student364@example.edu,2005-03-12,Female,9197088689,Coimbatore,B.Com,Commerce,3,2023-11-25,Active
+STU0365,Manoj,Raj,student365@example.edu,2003-09-04,Female,9863599447,Madurai,BCA,Computer Applications,2,2023-03-31,Active
+STU0366,Priya,Shetty,student366@example.edu,2002-12-01,Female,9534212844,Pune,BCA,Computer Applications,3,2023-05-23,Graduated
+STU0367,Pooja,Verma,student367@example.edu,2005-03-07,Male,9230409444,Bengaluru,MCA,Computer Applications,1,2022-12-26,Active
+STU0368,Manoj,Menon,student368@example.edu,2004-06-28,Female,9725265416,Trivandrum,MCA,Computer Applications,2,2024-07-02,Active
+STU0369,Nandhini,Reddy,student369@example.edu,2002-03-20,Prefer not to say,9968977829,Coimbatore,BCA,Computer Applications,1,2026-01-13,Active
+STU0370,Gokul,Pillai,student370@example.edu,2005-03-03,Male,9716203465,Mysuru,BCA,Computer Applications,1,2022-09-12,On Leave
+STU0371,Sanjay,Kumar,student371@example.edu,2001-12-08,Male,9300951978,Hyderabad,B.Com,Commerce,4,2024-05-25,Active
+STU0372,Riya,Nair,student372@example.edu,2007-04-05,Prefer not to say,9542373256,Mumbai,BCA,Computer Applications,2,2024-01-26,On Leave
+STU0373,Aadhya,Reddy,student373@example.edu,2001-07-16,Male,9790042893,Mumbai,B.Sc Computer Science,Computer Science,4,2024-10-06,Active
+STU0374,Karthik,Verma,student374@example.edu,2007-12-31,Prefer not to say,9684671539,Pune,BCA,Computer Applications,4,2024-06-05,Active
+STU0375,Nandhini,Joshi,student375@example.edu,2004-05-09,Male,9127984900,Kochi,BBA,Business Administration,3,2023-12-06,Graduated
+STU0376,Kavya,Kumar,student376@example.edu,2005-04-16,Other,9923390510,Trivandrum,B.Sc Computer Science,Computer Science,1,2025-05-20,Active
+STU0377,Diya,Iyer,student377@example.edu,2002-12-27,Female,9920392140,Madurai,MCA,Computer Applications,2,2025-05-28,Graduated
+STU0378,Keerthana,Gupta,student378@example.edu,2001-12-22,Other,9965661638,Kochi,B.Sc Computer Science,Computer Science,2,2023-09-28,Graduated
+STU0379,Aarav,Krishnan,student379@example.edu,2006-04-25,Prefer not to say,9682101860,Hyderabad,BBA,Business Administration,2,2023-06-21,Active
+STU0380,Sanjay,Sharma,student380@example.edu,2002-08-10,Male,9121397518,Mumbai,BCA,Computer Applications,1,2025-10-15,On Leave
+STU0381,Aarav,Pillai,student381@example.edu,2001-06-18,Male,9961596686,Kochi,BBA,Business Administration,2,2024-04-28,Active
+STU0382,Aarav,Nair,student382@example.edu,2001-03-30,Other,9177880216,Kochi,BBA,Business Administration,2,2025-05-13,On Leave
+STU0383,Vijay,Iyer,student383@example.edu,2003-08-14,Male,9886356993,Mysuru,B.Sc Computer Science,Computer Science,3,2023-03-07,On Leave
+STU0384,Karthik,Pillai,student384@example.edu,2002-07-03,Male,9506286844,Hyderabad,MCA,Computer Applications,3,2026-02-23,Active
+STU0385,Arjun,Patel,student385@example.edu,2007-11-15,Prefer not to say,9927672827,Trivandrum,B.Tech,Engineering,1,2025-08-17,Active
+STU0386,Diya,Raj,student386@example.edu,2007-03-04,Female,9632774653,Coimbatore,B.Sc Computer Science,Computer Science,2,2025-08-02,Active
+STU0387,Pooja,Reddy,student387@example.edu,2003-08-01,Female,9982252644,Kochi,MCA,Computer Applications,3,2023-05-10,On Leave
+STU0388,Aarav,Das,student388@example.edu,2007-10-10,Other,9375584366,Chennai,MCA,Computer Applications,2,2022-10-17,Active
+STU0389,Aadhya,Gupta,student389@example.edu,2001-11-12,Prefer not to say,9506639535,Kochi,B.Com,Commerce,4,2024-09-25,Graduated
+STU0390,Priya,Iyer,student390@example.edu,2001-10-28,Female,9958128631,Bengaluru,B.Com,Commerce,2,2024-12-11,Active
+STU0391,Aarav,Pillai,student391@example.edu,2000-10-30,Male,9503144836,Coimbatore,B.Sc Computer Science,Computer Science,1,2024-05-01,Active
+STU0392,Varun,Reddy,student392@example.edu,2007-11-25,Prefer not to say,9801835431,Coimbatore,B.Sc Computer Science,Computer Science,4,2022-08-03,Graduated
+STU0393,Gokul,Mishra,student393@example.edu,2001-02-18,Male,9303994042,Mysuru,MCA,Computer Applications,1,2024-04-09,Graduated
+STU0394,Pooja,Verma,student394@example.edu,2003-05-03,Female,9153295652,Mysuru,B.Sc Computer Science,Computer Science,3,2023-09-30,Graduated
+STU0395,Varun,Bose,student395@example.edu,2004-01-17,Prefer not to say,9194090232,Hyderabad,MCA,Computer Applications,1,2022-06-08,Graduated
+STU0396,Sanjay,Rao,student396@example.edu,2002-04-27,Other,9187978213,Pune,BCA,Computer Applications,1,2023-05-16,Active
+STU0397,Meera,Gupta,student397@example.edu,2007-05-31,Female,9789198776,Mumbai,B.Com,Commerce,4,2023-11-25,On Leave
+STU0398,Diya,Krishnan,student398@example.edu,2002-02-03,Female,9382711894,Pune,B.Com,Commerce,3,2024-11-29,On Leave
+STU0399,Krishna,Menon,student399@example.edu,2001-09-11,Female,9192027526,Kochi,B.Sc Computer Science,Computer Science,1,2026-04-27,Graduated
+STU0400,Rahul,Joshi,student400@example.edu,2004-05-04,Prefer not to say,9675004218,Pune,MCA,Computer Applications,1,2025-05-06,Graduated
+STU0401,Gokul,Menon,student401@example.edu,2000-11-19,Female,9639127345,Trivandrum,B.Com,Commerce,3,2024-08-17,Graduated
+STU0402,Sahana,Joshi,student402@example.edu,2001-05-07,Male,9279491823,Madurai,B.Tech,Engineering,2,2024-12-06,Active
+STU0403,Arjun,Sharma,student403@example.edu,2007-08-30,Male,9983221403,Coimbatore,B.Com,Commerce,1,2024-11-08,Graduated
+STU0404,Krishna,Pillai,student404@example.edu,2000-12-22,Prefer not to say,9692763677,Kochi,B.Tech,Engineering,1,2024-08-03,Active
+STU0405,Sneha,Thomas,student405@example.edu,2001-04-05,Male,9259128258,Trivandrum,BCA,Computer Applications,4,2024-09-26,Graduated
+STU0406,Vijay,Iyer,student406@example.edu,2003-03-17,Other,9541189818,Hyderabad,BCA,Computer Applications,1,2025-06-01,On Leave
+STU0407,Karthik,Bose,student407@example.edu,2000-06-02,Other,9532689999,Coimbatore,BBA,Business Administration,4,2023-05-19,Graduated
+STU0408,Divya,Gupta,student408@example.edu,2003-09-19,Male,9152925780,Pune,BCA,Computer Applications,4,2026-04-15,Active
+STU0409,Gokul,Krishnan,student409@example.edu,2003-05-26,Other,9627872109,Chennai,BCA,Computer Applications,3,2024-02-27,Active
+STU0410,Arjun,Singh,student410@example.edu,2003-08-07,Prefer not to say,9749591392,Chennai,B.Tech,Engineering,4,2023-12-04,Active
+STU0411,Riya,Rao,student411@example.edu,2005-10-16,Female,9653266624,Coimbatore,B.Com,Commerce,4,2024-07-05,Active
+STU0412,Meera,Shetty,student412@example.edu,2005-11-17,Female,9286549068,Madurai,B.Com,Commerce,2,2025-08-08,Active
+STU0413,Manoj,Sharma,student413@example.edu,2005-02-12,Other,9856594938,Madurai,MCA,Computer Applications,1,2022-09-12,Active
+STU0414,Nikhil,Thomas,student414@example.edu,2007-02-15,Female,9359779054,Kochi,BBA,Business Administration,4,2023-02-09,On Leave
+STU0415,Divya,Thomas,student415@example.edu,2006-07-31,Other,9469634556,Coimbatore,MCA,Computer Applications,4,2025-07-04,Active
+STU0416,Pooja,Reddy,student416@example.edu,2004-05-02,Male,9714457408,Madurai,B.Sc Computer Science,Computer Science,1,2022-09-10,Active
+STU0417,Karthik,Menon,student417@example.edu,2003-01-07,Prefer not to say,9651131533,Bengaluru,B.Tech,Engineering,2,2026-01-25,Active
+STU0418,Sanjay,Nair,student418@example.edu,2006-09-28,Male,9371002172,Trivandrum,B.Tech,Engineering,2,2022-06-18,Active
+STU0419,Akash,Das,student419@example.edu,2003-11-29,Other,9334300190,Pune,B.Com,Commerce,4,2024-12-27,Active
+STU0420,Harini,Shetty,student420@example.edu,2006-07-22,Female,9649233665,Kochi,BBA,Business Administration,4,2022-12-27,Graduated
+STU0421,Karthik,Raj,student421@example.edu,2003-05-07,Female,9617262695,Chennai,BBA,Business Administration,3,2026-04-02,Active
+STU0422,Krishna,Pillai,student422@example.edu,2007-05-11,Other,9302250101,Coimbatore,B.Sc Computer Science,Computer Science,3,2026-05-27,Graduated
+STU0423,Rohan,Menon,student423@example.edu,2007-05-29,Male,9874471936,Bengaluru,BCA,Computer Applications,4,2024-03-16,On Leave
+STU0424,Meera,Das,student424@example.edu,2004-05-09,Male,9468472812,Madurai,B.Com,Commerce,4,2022-08-12,Graduated
+STU0425,Karthik,Bose,student425@example.edu,2005-09-08,Male,9806108387,Mumbai,B.Tech,Engineering,3,2024-02-05,Active
+STU0426,Meera,Iyer,student426@example.edu,2002-11-25,Male,9829835592,Kochi,B.Com,Commerce,2,2025-07-19,Active
+STU0427,Kavya,Krishnan,student427@example.edu,2004-09-18,Other,9379773344,Trivandrum,MCA,Computer Applications,3,2024-04-09,Active
+STU0428,Riya,Iyer,student428@example.edu,2007-02-11,Female,9607042021,Madurai,B.Com,Commerce,1,2025-09-08,Graduated
+STU0429,Ananya,Gupta,student429@example.edu,2004-08-19,Male,9247494816,Madurai,BBA,Business Administration,3,2022-09-19,Active
+STU0430,Rahul,Joshi,student430@example.edu,2003-07-19,Female,9623535947,Kochi,B.Com,Commerce,2,2023-06-05,Active
+STU0431,Neha,Sharma,student431@example.edu,2003-01-25,Male,9718774770,Coimbatore,BCA,Computer Applications,4,2023-08-03,On Leave
+STU0432,Sahana,Reddy,student432@example.edu,2007-02-07,Prefer not to say,9560662565,Pune,MCA,Computer Applications,4,2024-10-27,On Leave
+STU0433,Aarav,Sharma,student433@example.edu,2004-03-08,Other,9912659064,Mumbai,BBA,Business Administration,2,2022-06-29,Active
+STU0434,Aarav,Kumar,student434@example.edu,2002-07-15,Other,9435106513,Coimbatore,B.Tech,Engineering,2,2026-04-21,Active
+STU0435,Priya,Shetty,student435@example.edu,2001-11-15,Female,9420192227,Hyderabad,BBA,Business Administration,3,2022-10-12,On Leave
+STU0436,Pooja,Shetty,student436@example.edu,2004-11-11,Male,9468006578,Pune,BBA,Business Administration,3,2026-04-07,Active
+STU0437,Rohan,Rao,student437@example.edu,2000-03-19,Male,9880791577,Coimbatore,MCA,Computer Applications,4,2023-09-11,Active
+STU0438,Pooja,Kumar,student438@example.edu,2001-05-19,Female,9502859804,Hyderabad,BBA,Business Administration,2,2024-06-20,Graduated
+STU0439,Divya,Sharma,student439@example.edu,2007-06-04,Female,9151791998,Chennai,BBA,Business Administration,1,2023-01-08,On Leave
+STU0440,Riya,Gupta,student440@example.edu,2005-04-27,Male,9320648482,Bengaluru,BCA,Computer Applications,3,2026-05-08,Active
+STU0441,Rahul,Iyer,student441@example.edu,2006-12-25,Male,9549710722,Chennai,B.Tech,Engineering,3,2025-10-23,Graduated
+STU0442,Pooja,Raj,student442@example.edu,2001-04-11,Prefer not to say,9313295228,Trivandrum,BCA,Computer Applications,3,2023-01-04,Active
+STU0443,Rohan,Das,student443@example.edu,2004-01-06,Prefer not to say,9417130941,Coimbatore,BBA,Business Administration,2,2026-05-11,Active
+STU0444,Varun,Bose,student444@example.edu,2003-09-16,Female,9113689561,Chennai,MCA,Computer Applications,4,2023-09-24,Active
+STU0445,Manoj,Joshi,student445@example.edu,2001-09-02,Female,9876920515,Chennai,B.Tech,Engineering,4,2022-12-02,Active
+STU0446,Karthik,Menon,student446@example.edu,2002-12-17,Female,9207169001,Coimbatore,B.Com,Commerce,3,2025-01-06,Active
+STU0447,Keerthana,Singh,student447@example.edu,2004-10-10,Female,9914115345,Bengaluru,B.Sc Computer Science,Computer Science,3,2023-01-24,Active
+STU0448,Keerthana,Nair,student448@example.edu,2003-09-08,Prefer not to say,9767660223,Hyderabad,B.Tech,Engineering,2,2024-06-02,Active
+STU0449,Nikhil,Pillai,student449@example.edu,2004-06-29,Prefer not to say,9391878557,Mysuru,MCA,Computer Applications,1,2024-08-28,On Leave
+STU0450,Sahana,Mishra,student450@example.edu,2001-04-08,Female,9271149511,Chennai,B.Tech,Engineering,2,2023-02-27,On Leave
+STU0451,Nandhini,Joshi,student451@example.edu,2002-01-12,Prefer not to say,9936621291,Kochi,B.Com,Commerce,4,2025-11-03,Graduated
+STU0452,Aarav,Nair,student452@example.edu,2001-04-07,Prefer not to say,9149362414,Chennai,B.Com,Commerce,4,2024-09-20,Active
+STU0453,Karthik,Pillai,student453@example.edu,2007-07-06,Female,9564766900,Madurai,BCA,Computer Applications,2,2024-04-23,On Leave
+STU0454,Nikhil,Gupta,student454@example.edu,2000-02-17,Male,9642849045,Pune,MCA,Computer Applications,1,2026-01-08,On Leave
+STU0455,Keerthana,Patel,student455@example.edu,2003-08-06,Other,9398668947,Bengaluru,BCA,Computer Applications,4,2023-10-07,Graduated
+STU0456,Kavya,Verma,student456@example.edu,2004-07-09,Female,9592949064,Pune,B.Tech,Engineering,4,2023-09-25,Graduated
+STU0457,Riya,Reddy,student457@example.edu,2003-07-18,Prefer not to say,9900194244,Bengaluru,B.Com,Commerce,4,2023-01-30,Active
+STU0458,Priya,Mishra,student458@example.edu,2001-01-07,Other,9645823493,Mumbai,BCA,Computer Applications,1,2025-10-20,Active
+STU0459,Karthik,Thomas,student459@example.edu,2000-08-10,Prefer not to say,9456452891,Mumbai,B.Sc Computer Science,Computer Science,3,2023-08-31,Graduated
+STU0460,Divya,Bose,student460@example.edu,2005-01-27,Female,9915313588,Madurai,B.Tech,Engineering,3,2023-01-20,Active
+STU0461,Neha,Krishnan,student461@example.edu,2006-02-21,Other,9853869899,Chennai,B.Tech,Engineering,3,2025-05-05,Active
+STU0462,Gokul,Patel,student462@example.edu,2004-08-03,Other,9755897094,Madurai,B.Com,Commerce,2,2023-01-06,Active
+STU0463,Ananya,Gupta,student463@example.edu,2002-02-19,Female,9912982916,Mysuru,MCA,Computer Applications,4,2024-04-23,Active
+STU0464,Nandhini,Joshi,student464@example.edu,2005-02-16,Male,9635613177,Bengaluru,BCA,Computer Applications,4,2026-02-08,Graduated
+STU0465,Pooja,Sharma,student465@example.edu,2006-07-24,Male,9842833609,Trivandrum,BBA,Business Administration,4,2025-02-14,Active
+STU0466,Pooja,Nair,student466@example.edu,2007-05-17,Other,9641284117,Mysuru,BCA,Computer Applications,4,2025-10-12,On Leave
+STU0467,Divya,Menon,student467@example.edu,2003-11-05,Prefer not to say,9964144020,Coimbatore,B.Sc Computer Science,Computer Science,4,2024-01-24,Active
+STU0468,Rahul,Raj,student468@example.edu,2007-11-13,Other,9864369269,Mumbai,B.Tech,Engineering,3,2025-06-26,Active
+STU0469,Ishaan,Rao,student469@example.edu,2007-09-13,Male,9862782374,Coimbatore,BBA,Business Administration,3,2024-05-08,Graduated
+STU0470,Varun,Pillai,student470@example.edu,2003-12-13,Prefer not to say,9725783470,Trivandrum,B.Tech,Engineering,1,2025-07-26,On Leave
+STU0471,Harini,Verma,student471@example.edu,2000-02-22,Female,9127135757,Mysuru,B.Sc Computer Science,Computer Science,4,2025-05-06,Active
+STU0472,Aadhya,Sharma,student472@example.edu,2001-10-21,Other,9257226287,Bengaluru,MCA,Computer Applications,3,2024-01-08,Active
+STU0473,Ishaan,Verma,student473@example.edu,2005-01-27,Male,9897159606,Mumbai,BCA,Computer Applications,3,2022-12-27,On Leave
+STU0474,Kavya,Shetty,student474@example.edu,2007-10-09,Female,9509721231,Mysuru,B.Tech,Engineering,3,2026-02-20,On Leave
+STU0475,Sahana,Pillai,student475@example.edu,2000-02-23,Male,9766323040,Pune,BBA,Business Administration,1,2023-10-28,Active
+STU0476,Nandhini,Krishnan,student476@example.edu,2002-03-03,Prefer not to say,9290509600,Chennai,BBA,Business Administration,2,2024-01-24,Active
+STU0477,Diya,Shetty,student477@example.edu,2000-06-15,Other,9697643222,Hyderabad,BCA,Computer Applications,4,2024-10-25,Active
+STU0478,Diya,Joshi,student478@example.edu,2003-09-15,Male,9142885885,Coimbatore,B.Sc Computer Science,Computer Science,1,2025-01-11,Active
+STU0479,Divya,Sharma,student479@example.edu,2005-07-02,Other,9178255153,Kochi,B.Tech,Engineering,3,2025-08-16,Graduated
+STU0480,Kavya,Patel,student480@example.edu,2005-08-31,Prefer not to say,9683127878,Mumbai,BBA,Business Administration,1,2023-04-23,On Leave
+STU0481,Aditya,Krishnan,student481@example.edu,2007-06-10,Other,9487403718,Hyderabad,MCA,Computer Applications,2,2024-04-10,Active
+STU0482,Rohan,Raj,student482@example.edu,2006-04-18,Female,9223181755,Kochi,BBA,Business Administration,4,2026-01-20,On Leave
+STU0483,Kavya,Raj,student483@example.edu,2000-06-12,Other,9509495719,Chennai,BBA,Business Administration,2,2026-03-29,On Leave
+STU0484,Krishna,Verma,student484@example.edu,2000-04-11,Other,9652235149,Mumbai,B.Tech,Engineering,3,2025-04-24,On Leave
+STU0485,Sanjay,Sharma,student485@example.edu,2003-08-05,Female,9203032434,Coimbatore,B.Sc Computer Science,Computer Science,2,2025-04-18,Graduated
+STU0486,Varun,Kumar,student486@example.edu,2002-05-13,Male,9835948208,Mysuru,B.Tech,Engineering,1,2026-03-04,Active
+STU0487,Ishaan,Verma,student487@example.edu,2007-04-02,Male,9125504528,Pune,B.Tech,Engineering,4,2022-10-26,Active
+STU0488,Aadhya,Reddy,student488@example.edu,2001-12-30,Female,9717361056,Madurai,BCA,Computer Applications,1,2023-10-29,Active
+STU0489,Rahul,Gupta,student489@example.edu,2004-11-08,Female,9518224445,Chennai,B.Com,Commerce,4,2024-03-09,Graduated
+STU0490,Aarav,Raj,student490@example.edu,2007-11-10,Other,9639917068,Chennai,BCA,Computer Applications,1,2022-10-27,Active
+STU0491,Sahana,Singh,student491@example.edu,2003-02-27,Prefer not to say,9524249629,Bengaluru,BBA,Business Administration,1,2024-11-13,On Leave
+STU0492,Diya,Verma,student492@example.edu,2004-05-20,Other,9780801356,Coimbatore,MCA,Computer Applications,2,2025-06-22,Active
+STU0493,Harini,Krishnan,student493@example.edu,2001-05-19,Female,9714951911,Trivandrum,BCA,Computer Applications,2,2022-08-25,On Leave
+STU0494,Varun,Verma,student494@example.edu,2002-05-10,Male,9543084388,Mumbai,BCA,Computer Applications,3,2024-05-05,Active
+STU0495,Diya,Patel,student495@example.edu,2002-03-06,Male,9820457041,Trivandrum,MCA,Computer Applications,3,2023-01-21,Active
+STU0496,Keerthana,Verma,student496@example.edu,2003-04-05,Female,9369173782,Chennai,B.Com,Commerce,1,2026-03-07,Active
+STU0497,Pooja,Joshi,student497@example.edu,2004-01-02,Male,9207422565,Hyderabad,B.Com,Commerce,3,2023-02-18,Graduated
+STU0498,Aditya,Rao,student498@example.edu,2005-01-19,Other,9844594995,Trivandrum,B.Sc Computer Science,Computer Science,4,2024-04-03,Active
+STU0499,Vijay,Joshi,student499@example.edu,2004-10-20,Female,9436311814,Madurai,B.Sc Computer Science,Computer Science,3,2023-05-12,Active
+STU0500,Akash,Mishra,student500@example.edu,2001-07-04,Other,9615346649,Pune,B.Sc Computer Science,Computer Science,3,2026-03-23,On Leave
